@@ -1,0 +1,30 @@
+{
+  "region": "Nepal tile-642 centre crop (3000\u00d73000 px, 24km\u00d724km)",
+  "area_bias_applied_m": 37.994,
+  "nepal_raw_bias_vs_hma_m": 16.13448382546309,
+  "verdict": "Bias is CONSISTENT \u2192 AREA correction transfers to Nepal",
+  "pixel_metrics": {
+    "dshat_raw": {
+      "mae": 16.376294143571407,
+      "rmse": 17.15152014679448,
+      "bias": 16.13448382546309,
+      "r2": 0.9967507081714085,
+      "n": 8929173
+    },
+    "dshat_bc": {
+      "mae": 54.14620083979878,
+      "rmse": 54.440435326991405,
+      "bias": 54.12862387693923,
+      "r2": 0.9672639208971499,
+      "n": 8929173
+    },
+    "copernicus": {
+      "mae": 25.79515961731781,
+      "rmse": 26.301481163111777,
+      "bias": 25.597460941338802,
+      "r2": 0.9923591109140403,
+      "n": 8929173
+    }
+  },
+  "generated": "2026-06-04 22:31:59"
+}

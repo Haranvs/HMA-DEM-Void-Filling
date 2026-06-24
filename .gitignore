@@ -1,0 +1,40 @@
+# Large data files — do not commit
+*.tif
+*.tiff
+*.TIF
+*.h5
+*.hdf5
+*.nc
+*.npz
+*.jp2
+*.zip
+*.tar.gz
+*.SAFE/
+*.pt
+*.pth
+
+# Virtual environments
+.venv312/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+*.aux.xml
+
+# Large satellite data folders
+icesat2/
+icesat2_468/
+data_s2_tile468/
+ZONE/
+area/
+
+# Large model checkpoints (> 5 MB kept out)
+DEM SR/esrgan/checkpoints/generator_99.pth
+DEM SR/esrgan/ESRGAN-pytorch-master/parameters/
+DEM SR/srgan/checkpoints-p64-b16/discriminator_final_099.pth
+srgan_himalaya_generator_best.pth
+ds_hat_v2_best.pt
+processed_patches.npz

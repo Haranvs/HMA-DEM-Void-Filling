@@ -1,0 +1,4 @@
+region,dshat_mae,dshat_rmse,dshat_bias,dshat_r2,cop_mae,cop_rmse
+ALL,11.777,25.665,0.0,0.9988,22.165,27.256
+NON_VOID,7.872,14.711,2.866,0.9996,21.827,25.626
+VOID,19.409,39.029,-5.603,0.997,22.734,29.798

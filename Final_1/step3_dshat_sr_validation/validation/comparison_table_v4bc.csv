@@ -1,0 +1,8 @@
+Method,MAE,RMSE,Bias,R2
+Copernicus bilinear (prior),25.48m,33.14m,N/A,N/A
+Copernicus (ICESat-2 val.),22.17m,27.26m,-20.31m,0.9986
+Feature-Fused fill,72.11m,132.36m,0.00m,0.9674
+Himalayan SRGAN,77.74m,158.30m,N/A,N/A
+"DS-HAT v2 (zeros, wrong arch)",73.27m,96.46m,-66.33m,0.9833
+"DS-HAT v4 (correct, raw)",39.75m,45.85m,-37.99m,0.9962
+DS-HAT v4bc (bias-corrected),11.78m,25.67m,0.00m,0.9988

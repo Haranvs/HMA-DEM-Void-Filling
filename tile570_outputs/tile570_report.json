@@ -1,0 +1,86 @@
+{
+  "clip": {
+    "row": 8704,
+    "col": 5120,
+    "size": 2048,
+    "original_valid_percent": 92.98148155212402
+  },
+  "sentinel_aligned": {
+    "nonzero_percent": 100.0,
+    "min": 1109.9556884765625,
+    "max": 6655.77197265625
+  },
+  "holdout_pixels": 163972,
+  "validation_on_hidden_original_8m_pixels": {
+    "cubic": {
+      "mae_m": 1.1223715543746948,
+      "rmse_m": 1.641809105873108,
+      "bias_m": 0.008232549764215946,
+      "p95_abs_m": 3.3392608165740967,
+      "r2": 0.9999713897705078,
+      "pixels": 163972
+    },
+    "lanczos": {
+      "mae_m": 1.020542025566101,
+      "rmse_m": 1.5042027235031128,
+      "bias_m": 0.008608570322394371,
+      "p95_abs_m": 3.026123046875,
+      "r2": 0.9999759793281555,
+      "pixels": 163972
+    },
+    "fillnodata_masked_original": {
+      "mae_m": 34.88410568237305,
+      "rmse_m": 44.782894134521484,
+      "bias_m": 4.065534591674805,
+      "p95_abs_m": 92.09150695800781,
+      "r2": 0.9787255525588989,
+      "pixels": 163972
+    },
+    "weighted_cnn_with_sentinel_b4": {
+      "mae_m": 4.499875068664551,
+      "rmse_m": 6.212790012359619,
+      "bias_m": -1.878524661064148,
+      "p95_abs_m": 12.508443832397461,
+      "r2": 0.9995905160903931,
+      "pixels": 163972
+    }
+  },
+  "all_valid_original_pixels_baseline": {
+    "cubic": {
+      "mae_m": 1.398025631904602,
+      "rmse_m": 2.1464879512786865,
+      "bias_m": 0.013185263611376286,
+      "p95_abs_m": 4.33526611328125,
+      "r2": 0.9999531507492065,
+      "pixels": 3899926
+    },
+    "lanczos": {
+      "mae_m": 1.2878947257995605,
+      "rmse_m": 1.9977515935897827,
+      "bias_m": 0.014327582903206348,
+      "p95_abs_m": 3.9994964599609375,
+      "r2": 0.999959409236908,
+      "pixels": 3899926
+    },
+    "weighted_cnn_with_sentinel_b4": {
+      "mae_m": 4.684961795806885,
+      "rmse_m": 6.422189235687256,
+      "bias_m": -1.618322730064392,
+      "p95_abs_m": 12.932296752929688,
+      "r2": 0.9995805025100708,
+      "pixels": 3899926
+    }
+  },
+  "training_final": {
+    "loss": 0.0035048474092036486,
+    "mse": 2.944682455563452e-05,
+    "val_loss": 0.0033014328218996525,
+    "val_mse": 2.6265044652973302e-05
+  },
+  "outputs": {
+    "clip_original": "/Users/haranvs/Downloads/IITJ/tile570_outputs/tile570_8m_clip_original.tif",
+    "reference_filled": "/Users/haranvs/Downloads/IITJ/tile570_outputs/tile570_8m_reference_filled.tif",
+    "weighted_cnn": "/Users/haranvs/Downloads/IITJ/tile570_outputs/tile570_weighted_cnn_8m.tif",
+    "report": "/Users/haranvs/Downloads/IITJ/tile570_outputs/tile570_report.json"
+  }
+}

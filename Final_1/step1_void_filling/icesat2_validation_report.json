@@ -1,0 +1,35 @@
+{
+  "all_points": {
+    "label": "Filled DEM vs ICESat-2 (ALL points)",
+    "n_points": 24296,
+    "MAE_m": 28.18474393209659,
+    "RMSE_m": 79.04635444571178,
+    "Bias_m": 2.231763280140635,
+    "Std_m": 79.01484280702276,
+    "P95_abs_error_m": 103.52032470703125,
+    "R2": 0.9889937446974632,
+    "Pearson_r": 0.9945023380109601
+  },
+  "void_pixels": {
+    "label": "Filled DEM vs ICESat-2 (VOID pixels only) \u2190 KEY",
+    "n_points": 8568,
+    "MAE_m": 72.10900905975997,
+    "RMSE_m": 132.36102567429836,
+    "Bias_m": 0.000850317747541725,
+    "Std_m": 132.36102567156703,
+    "P95_abs_error_m": 306.88697509765547,
+    "R2": 0.9699442761773022,
+    "Pearson_r": 0.9849655920668983
+  },
+  "nonvoid_pixels": {
+    "label": "Filled DEM vs ICESat-2 (non-void pixels)",
+    "n_points": 15728,
+    "MAE_m": 4.256520151970709,
+    "RMSE_m": 10.404951384272279,
+    "Bias_m": 3.4470775134687144,
+    "Std_m": 9.81736573247671,
+    "P95_abs_error_m": 10.708654785156249,
+    "R2": 0.9998056627952365,
+    "Pearson_r": 0.9999136825058101
+  }
+}

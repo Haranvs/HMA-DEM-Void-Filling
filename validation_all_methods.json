@@ -1,0 +1,212 @@
+{
+  "DSF + Copernicus [full]": {
+    "VOID": {
+      "n": 41310,
+      "mae": 11.221937326483449,
+      "rmse": 22.902600859635708,
+      "bias": 4.775750914153277
+    },
+    "ALL": {
+      "n": 113151,
+      "mae": 7.11430027322838,
+      "rmse": 17.57918572398714,
+      "bias": 4.3553665594955975
+    },
+    "file": "/Users/haranvs/Downloads/IITJ/DSF_FullTile.tif"
+  },
+  "DSF + ALOS [full]": {
+    "VOID": {
+      "n": 41310,
+      "mae": 9.314336369222891,
+      "rmse": 23.024342344533427,
+      "bias": 6.982264278414635
+    },
+    "ALL": {
+      "n": 113151,
+      "mae": 6.417859273639922,
+      "rmse": 17.63714978047973,
+      "bias": 5.160936700967054
+    },
+    "file": "/Users/haranvs/Downloads/IITJ/tile503_DSF_ALOS.tif"
+  },
+  "GBM terrain + Copernicus [full]": {
+    "VOID": {
+      "n": 41310,
+      "mae": 10.819687445923826,
+      "rmse": 19.835954499673832,
+      "bias": -0.8637871917008026
+    },
+    "ALL": {
+      "n": 113151,
+      "mae": 6.96744392581724,
+      "rmse": 16.161000834077132,
+      "bias": 2.2964424743984084
+    },
+    "file": "/Users/haranvs/Downloads/IITJ/tile503_GBM15_COP.tif"
+  },
+  "GBM terrain + ALOS [full]": {
+    "VOID": {
+      "n": 41310,
+      "mae": 7.06135065378389,
+      "rmse": 16.253365653097404,
+      "bias": -1.4914695427626103
+    },
+    "ALL": {
+      "n": 113151,
+      "mae": 5.595322664111194,
+      "rmse": 14.627871898181787,
+      "bias": 2.067283581217055
+    },
+    "file": "/Users/haranvs/Downloads/IITJ/tile503_GBM15_ALOS.tif"
+  },
+  "GBM+SWIR + Copernicus [full]": {
+    "VOID": {
+      "n": 41310,
+      "mae": 10.819687445923826,
+      "rmse": 19.835954499673832,
+      "bias": -0.8637871917008026
+    },
+    "ALL": {
+      "n": 113151,
+      "mae": 6.96744392581724,
+      "rmse": 16.161000834077132,
+      "bias": 2.2964424743984084
+    },
+    "file": "/Users/haranvs/Downloads/IITJ/tile503_GBM20_COP.tif"
+  },
+  "GBM+SWIR + ALOS [full]": {
+    "VOID": {
+      "n": 41310,
+      "mae": 7.06135065378389,
+      "rmse": 16.253365653097404,
+      "bias": -1.4914695427626103
+    },
+    "ALL": {
+      "n": 113151,
+      "mae": 5.595322664111194,
+      "rmse": 14.627871898181787,
+      "bias": 2.067283581217055
+    },
+    "file": "/Users/haranvs/Downloads/IITJ/tile503_GBM20_ALOS.tif"
+  },
+  "DSF + FABDEM [full]": {
+    "VOID": {
+      "n": 41310,
+      "mae": 11.272073771306603,
+      "rmse": 22.889113851292144,
+      "bias": 4.3220869682568726
+    },
+    "ALL": {
+      "n": 113151,
+      "mae": 7.132604455565651,
+      "rmse": 17.5727714158234,
+      "bias": 4.189739586645331
+    },
+    "file": "/Users/haranvs/Downloads/IITJ/tile503_DSF_FABDEM.tif"
+  },
+  "GBM terrain + FABDEM [full]": {
+    "VOID": {
+      "n": 41310,
+      "mae": 10.819687445923826,
+      "rmse": 19.835954499673832,
+      "bias": -0.8637871917008026
+    },
+    "ALL": {
+      "n": 113151,
+      "mae": 6.96744392581724,
+      "rmse": 16.161000834077132,
+      "bias": 2.2964424743984084
+    },
+    "file": "/Users/haranvs/Downloads/IITJ/tile503_GBM15_FABDEM.tif"
+  },
+  "GBM+SWIR + FABDEM [full]": {
+    "VOID": {
+      "n": 41310,
+      "mae": 10.819687445923826,
+      "rmse": 19.835954499673832,
+      "bias": -0.8637871917008026
+    },
+    "ALL": {
+      "n": 113151,
+      "mae": 6.96744392581724,
+      "rmse": 16.161000834077132,
+      "bias": 2.2964424743984084
+    },
+    "file": "/Users/haranvs/Downloads/IITJ/tile503_GBM20_FABDEM.tif"
+  },
+  "GBM old pipeline [full]": {
+    "VOID": {
+      "n": 41310,
+      "mae": 12.339310943079006,
+      "rmse": 23.855947033288665,
+      "bias": 0.8608540483491814
+    },
+    "ALL": {
+      "n": 113151,
+      "mae": 7.522239258315233,
+      "rmse": 18.036138727998267,
+      "bias": 2.926087193636107
+    },
+    "file": "/Users/haranvs/Downloads/Claude_IITJ/outputs/GBM_FullTile.tif"
+  },
+  "DSF + Copernicus [clip]": {
+    "VOID": {
+      "n": 9069,
+      "mae": 66.9574985872202,
+      "rmse": 147.83506446554512,
+      "bias": 23.73049865850528
+    },
+    "ALL": {
+      "n": 23164,
+      "mae": 28.752192596556753,
+      "rmse": 92.84339310171441,
+      "bias": 11.3687281765853
+    },
+    "file": "/Users/haranvs/Downloads/IITJ/HMA_8m_DeltaSurfaceFill_complete.tif"
+  },
+  "GBM 20-feat + Copernicus [clip]": {
+    "VOID": {
+      "n": 6865,
+      "mae": 7.441855376285962,
+      "rmse": 13.460570962740112,
+      "bias": 0.765758041526311
+    },
+    "ALL": {
+      "n": 20960,
+      "mae": 5.241725752735866,
+      "rmse": 11.37126210726089,
+      "bias": 2.5472450431066616
+    },
+    "file": "/Users/haranvs/Downloads/Claude_IITJ/outputs/HMA_8m_network_complete.tif"
+  },
+  "GBM 20-feat + FABDEM [clip]": {
+    "VOID": {
+      "n": 9069,
+      "mae": 5.958213739692738,
+      "rmse": 10.995994877519585,
+      "bias": 0.40241488701638134
+    },
+    "ALL": {
+      "n": 23164,
+      "mae": 4.870198369211452,
+      "rmse": 10.518723211142008,
+      "bias": 2.2354872974783744
+    },
+    "file": "/Users/haranvs/Downloads/Claude_IITJ/outputs/HMA_8m_FABDEM_filled.tif"
+  },
+  "CRPAG CNN [clip]": {
+    "VOID": {
+      "n": 9069,
+      "mae": 369.52860009566416,
+      "rmse": 619.5697764857144,
+      "bias": 53.83745922644276
+    },
+    "ALL": {
+      "n": 23164,
+      "mae": 147.21263414243614,
+      "rmse": 387.75248983014313,
+      "bias": 23.15600931638264
+    },
+    "file": "/Users/haranvs/Downloads/IITJ/CRPAG_clipped_filled.tif"
+  }
+}

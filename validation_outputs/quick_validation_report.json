@@ -1,0 +1,52 @@
+{
+  "crpag_filled_vs_repaired_reference_on_original_void_area": {
+    "mae_m": 421.69207763671875,
+    "rmse_m": 506.4437561035156,
+    "bias_m": 359.0787658691406,
+    "p95_abs_m": 849.2816162109375,
+    "r2": -0.8327662944793701,
+    "pixels": 2337163
+  },
+  "crpag_filled_vs_repaired_reference_on_known_area": {
+    "mae_m": 1.617805173736997e-05,
+    "rmse_m": 4.1441464418312535e-05,
+    "bias_m": 7.534952601417899e-06,
+    "p95_abs_m": 0.0001220703125,
+    "r2": 1.0,
+    "pixels": 1857141
+  },
+  "superres_cubic_vs_crpag_filled": {
+    "mae_m": 8.529121398925781,
+    "rmse_m": 25.320829391479492,
+    "bias_m": 0.0022442741319537163,
+    "p95_abs_m": 23.9388427734375,
+    "r2": 0.9933462738990784,
+    "pixels": 4194304
+  },
+  "superres_lanczos_vs_crpag_filled": {
+    "mae_m": 8.487702369689941,
+    "rmse_m": 24.855926513671875,
+    "bias_m": 0.0002132798545062542,
+    "p95_abs_m": 24.119853973388672,
+    "r2": 0.9935883283615112,
+    "pixels": 4194304
+  },
+  "superres_quick_residual_cnn_vs_crpag_filled": {
+    "mae_m": 9.401066780090332,
+    "rmse_m": 25.502180099487305,
+    "bias_m": -0.7566016912460327,
+    "p95_abs_m": 27.412700653076172,
+    "r2": 0.9932506084442139,
+    "pixels": 4194304
+  },
+  "superres_quick_training_final": {
+    "loss": 0.0050650606863200665,
+    "mse": 0.00018554426787886769,
+    "val_loss": 0.004455188289284706,
+    "val_mse": 0.000137011258630082
+  },
+  "outputs": {
+    "superres_quick": "/Users/haranvs/Downloads/IITJ/validation_outputs/superres_quick_residual_cnn_8m.tif",
+    "crpag_filled": "/Users/haranvs/Downloads/IITJ/validation_outputs/Filled_DEM_CRPAG_updated.tif"
+  }
+}

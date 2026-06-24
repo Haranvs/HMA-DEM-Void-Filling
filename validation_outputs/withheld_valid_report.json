@@ -1,0 +1,53 @@
+{
+  "holdout_pixels": 218443,
+  "training_pixels_after_buffer": 1587875,
+  "validation_on_hidden_original_8m_pixels": {
+    "cubic": {
+      "mae_m": 2.9149789810180664,
+      "rmse_m": 10.377930641174316,
+      "bias_m": 0.6273433566093445,
+      "p95_abs_m": 7.49871826171875,
+      "r2": 0.9993743300437927,
+      "pixels": 218443
+    },
+    "lanczos": {
+      "mae_m": 2.877171277999878,
+      "rmse_m": 10.386819839477539,
+      "bias_m": 0.5743374228477478,
+      "p95_abs_m": 7.570605278015137,
+      "r2": 0.9993732571601868,
+      "pixels": 218443
+    },
+    "crpag_target": {
+      "mae_m": 1.7968017345992848e-05,
+      "rmse_m": 4.405967047205195e-05,
+      "bias_m": 8.903399248083588e-06,
+      "p95_abs_m": 0.0001220703125,
+      "r2": 1.0,
+      "pixels": 218443
+    },
+    "classical_fillnodata_from_masked_original": {
+      "mae_m": 49.17019271850586,
+      "rmse_m": 63.57217025756836,
+      "bias_m": -1.7555910348892212,
+      "p95_abs_m": 130.80990600585938,
+      "r2": 0.9765210747718811,
+      "pixels": 218443
+    },
+    "weighted_cnn": {
+      "mae_m": 4.7834038734436035,
+      "rmse_m": 12.187236785888672,
+      "bias_m": 2.5309042930603027,
+      "p95_abs_m": 12.786218643188477,
+      "r2": 0.9991371035575867,
+      "pixels": 218443
+    }
+  },
+  "training_final": {
+    "loss": 0.004040891770273447,
+    "mse": 0.0002423803525744006,
+    "val_loss": 0.004642023239284754,
+    "val_mse": 0.00035643368028104305
+  },
+  "output": "/Users/haranvs/Downloads/IITJ/validation_outputs/withheld_valid_weighted_cnn_8m.tif"
+}

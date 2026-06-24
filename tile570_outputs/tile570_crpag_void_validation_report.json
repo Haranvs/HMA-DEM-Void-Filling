@@ -1,0 +1,50 @@
+{
+  "holdout_pixels": 228010,
+  "train_valid_pixels": 3606893,
+  "real_void_pixels_in_clip": 294378,
+  "validation_on_hidden_original_8m_pixels": {
+    "fillnodata_512": {
+      "mae_m": 39.77136993408203,
+      "rmse_m": 51.600101470947266,
+      "bias_m": -12.349753379821777,
+      "p95_abs_m": 105.32323455810547,
+      "r2": 0.971304178237915,
+      "pixels": 228010
+    },
+    "fillnodata_2048": {
+      "mae_m": 39.77136993408203,
+      "rmse_m": 51.600101470947266,
+      "bias_m": -12.349753379821777,
+      "p95_abs_m": 105.32323455810547,
+      "r2": 0.971304178237915,
+      "pixels": 228010
+    },
+    "crpag_style_model": {
+      "mae_m": 317.24200439453125,
+      "rmse_m": 403.45697021484375,
+      "bias_m": -272.15460205078125,
+      "p95_abs_m": 778.4652099609375,
+      "r2": -0.7543308734893799,
+      "pixels": 228010
+    },
+    "crpag_final_blended": {
+      "mae_m": 317.24200439453125,
+      "rmse_m": 403.45697021484375,
+      "bias_m": -272.15460205078125,
+      "p95_abs_m": 778.4652099609375,
+      "r2": -0.7543308734893799,
+      "pixels": 228010
+    }
+  },
+  "training_final": {
+    "loss": 0.05170145258307457,
+    "mse": 0.00490112230181694,
+    "val_loss": 0.1156245693564415,
+    "val_mse": 0.021595818921923637
+  },
+  "outputs": {
+    "filled_masked_validation": "/Users/haranvs/Downloads/IITJ/tile570_outputs/tile570_crpag_masked_validation_fill.tif",
+    "report": "/Users/haranvs/Downloads/IITJ/tile570_outputs/tile570_crpag_void_validation_report.json"
+  },
+  "interpretation_guardrail": "Metrics are computed only on real original DEM pixels that were hidden before training."
+}
