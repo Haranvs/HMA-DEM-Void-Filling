@@ -38,3 +38,4 @@ DEM SR/srgan/checkpoints-p64-b16/discriminator_final_099.pth
 srgan_himalaya_generator_best.pth
 ds_hat_v2_best.pt
 processed_patches.npz
+Unconfirmed*.crdownload
